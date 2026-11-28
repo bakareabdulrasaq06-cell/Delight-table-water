@@ -1,0 +1,135 @@
+/* 1. Global Reset & Base Typography */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #1e293b;
+  background-color: #f8fafc;
+  padding: 0 16px 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* 2. Header & Navigation Bar */
+header, nav {
+  background-color: #0284c7;
+  color: #ffffff;
+  padding: 16px;
+  border-radius: 0 0 12px 12px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+nav a:hover {
+  background-color: #0369a1;
+}
+
+/* 3. Headings & Intro Text */
+h1 {
+  font-size: 2rem;
+  color: #0369a1;
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: #0284c7;
+  margin: 28px 0 12px;
+  border-bottom: 2px solid #bae6fd;
+  padding-bottom: 4px;
+}
+
+h3 {
+  font-size: 1.15rem;
+  color: #0f172a;
+  margin-top: 10px;
+}
+
+p {
+  margin-bottom: 16px;
+  color: #334155;
+}
+
+/* 4. Product Images & Cards */
+img {
+  width: 100%;
+  max-width: 240px;
+  height: 220px;
+  object-fit: contain;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  display: block;
+  margin: 16px auto 8px;
+}
+
+/* 5. Contact Links & Buttons */
+a {
+  color: #0284c7;
+  font-weight: 600;
+}
+
+a[href^="mailto:"],
+a[href^="tel:"] {
+  display: inline-block;
+  background-color: #0284c7;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  margin: 6px 8px 6px 0;
+  transition: background 0.2s;
+}
+
+a[href^="mailto:"]:hover,
+a[href^="tel:"]:hover {
+  background-color: #0369a1;
+}
+
+/* 6. Footer */
+footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #cbd5e1;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+footer a {
+  margin: 0 8px;
+  text-decoration: none;
+}
+.price {
+  color: #0284c7;
+  font-weight: bold;
+  margin: 4px 0;
+}
+whatapps{
+ color:lightblue;   
+}
